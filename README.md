@@ -55,9 +55,9 @@ I enjoy taking ideas from a blank screen to working applications. My current foc
 
 </div>
 
-## ◈ 04 / PROJECT MISSIONS
+## ◈ 04 / PROJECT UNIVERSE
 
-<img src="https://raw.githubusercontent.com/ndeekshith8/ndeekshith8/main/assets/mission.svg" width="100%" alt="Animated project mission banner"/>
+<img src="https://raw.githubusercontent.com/ndeekshith8/ndeekshith8/main/assets/projects.svg" width="100%" alt="Animated project universe"/>
 
 ### 01 — SMART AGRICULTURE
 A web-first agriculture platform concept bringing farmer workflows together: crop guidance, equipment services, crop-health support, transport and market information.
@@ -89,21 +89,22 @@ A student-focused utility project for internal academic calculation workflows.
 
 [↗ Explore repository](https://github.com/ndeekshith8/Bec-Internal-cal)
 
-## ◈ 05 / CURRENT EXPLORATION
+## ◈ 05 / AI EXPLORATION
 
-<img src="https://raw.githubusercontent.com/ndeekshith8/ndeekshith8/main/assets/mission.svg" width="100%" alt="Animated exploration banner"/>
+<img src="https://raw.githubusercontent.com/ndeekshith8/ndeekshith8/main/assets/ai-lab.svg" width="100%" alt="Animated AI exploration lab"/>
 
 <div align="center">
 
 ![Generative AI](https://img.shields.io/badge/Generative_AI-EXPLORING-111827?style=for-the-badge&logo=openai&logoColor=white)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-EXPLORING-111827?style=for-the-badge&logo=probot&logoColor=00d9ff)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision-INTEREST-111827?style=for-the-badge&logo=opencv&logoColor=white)
+![Edge AI](https://img.shields.io/badge/Edge_AI-RESEARCH-111827?style=for-the-badge&logo= raspberrypi&logoColor=white)
 
 </div>
 
 ## ◈ 06 / CONNECT
 
-<img src="https://raw.githubusercontent.com/ndeekshith8/ndeekshith8/main/assets/mission.svg" width="100%" alt="Animated closing banner"/>
+<img src="https://raw.githubusercontent.com/ndeekshith8/ndeekshith8/main/assets/closing.svg" width="100%" alt="Animated profile closing sequence"/>
 
 <div align="center">
   <a href="https://github.com/ndeekshith8"><img src="https://img.shields.io/badge/GitHub-ndeekshith8-111827?style=for-the-badge&logo=github" alt="GitHub"/></a>
