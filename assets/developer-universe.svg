@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="t d">
+<title id="t">DEEKSHITH // THE DEVELOPER UNIVERSE</title>
+<desc id="d">An original animated sci-fi universe with a glowing central AI star, orbital worlds, a distant ringed planet, a spacecraft and a starfield.</desc>
+<defs>
+ <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030611"/><stop offset=".48" stop-color="#10183b"/><stop offset="1" stop-color="#180b32"/></linearGradient>
+ <radialGradient id="nebula"><stop stop-color="#6d28d9" stop-opacity=".38"/><stop offset=".55" stop-color="#2563eb" stop-opacity=".16"/><stop offset="1" stop-color="#030611" stop-opacity="0"/></radialGradient>
+ <radialGradient id="core"><stop stop-color="#f0fdff"/><stop offset=".13" stop-color="#a5f3fc"/><stop offset=".36" stop-color="#22d3ee"/><stop offset=".7" stop-color="#4f46e5"/><stop offset="1" stop-color="#312e81"/></radialGradient>
+ <linearGradient id="ring" x1="0" x2="1"><stop stop-color="#22d3ee" stop-opacity=".05"/><stop offset=".45" stop-color="#a5f3fc" stop-opacity=".9"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".1"/></linearGradient>
+ <linearGradient id="ship" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ecfeff"/><stop offset=".45" stop-color="#67e8f9"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+ <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#64748b" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="540" rx="24" fill="url(#space)"/>
+<rect width="1200" height="540" rx="24" fill="url(#grid)"/>
+<ellipse cx="590" cy="260" rx="500" ry="300" fill="url(#nebula)" filter="url(#blur)"/>
+<ellipse cx="930" cy="180" rx="210" ry="130" fill="#312e81" opacity=".16" filter="url(#blur)"/>
+<!-- starfield -->
+<g fill="#e0f2fe">
+ <circle cx="55" cy="78" r="1.7"><animate attributeName="opacity" values=".15;1;.15" dur="2.3s" repeatCount="indefinite"/></circle>
+ <circle cx="142" cy="185" r="1.2"><animate attributeName="opacity" values="1;.2;1" dur="3.1s" repeatCount="indefinite"/></circle>
+ <circle cx="260" cy="64" r="1.8"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+ <circle cx="380" cy="130" r="1.1"/><circle cx="480" cy="44" r="1.4"/><circle cx="710" cy="58" r="1.6"/>
+ <circle cx="820" cy="110" r="1.2"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+ <circle cx="1080" cy="62" r="1.6"/><circle cx="1140" cy="160" r="1.2"/><circle cx="1050" cy="380" r="1.4"/>
+ <circle cx="920" cy="465" r="1.5"/><circle cx="730" cy="450" r="1.1"/><circle cx="120" cy="420" r="1.5"/>
+ <circle cx="300" cy="470" r="1.2"/><circle cx="510" cy="390" r="1.4"/><circle cx="65" cy="300" r="1.1"/>
+</g>
+<g stroke="#bae6fd" stroke-width="1.4" opacity=".55">
+ <path d="M194 90v14m-7-7h14"><animateTransform attributeName="transform" type="rotate" from="0 194 97" to="360 194 97" dur="18s" repeatCount="indefinite"/></path>
+ <path d="M1030 280v16m-8-8h16"><animateTransform attributeName="transform" type="rotate" from="0 1030 288" to="-360 1030 288" dur="22s" repeatCount="indefinite"/></path>
+</g>
+<!-- orbital paths -->
+<g fill="none" stroke="#818cf8" stroke-width="1.2" opacity=".34">
+ <ellipse cx="600" cy="270" rx="390" ry="128" transform="rotate(-17 600 270)" stroke-dasharray="5 10"/>
+ <ellipse cx="600" cy="270" rx="310" ry="205" transform="rotate(25 600 270)" stroke-dasharray="2 9"/>
+ <ellipse cx="600" cy="270" rx="235" ry="105" transform="rotate(48 600 270)" stroke-dasharray="3 8"/>
+</g>
+<!-- distant ringed world -->
+<g transform="translate(1000 130)">
+ <ellipse rx="88" ry="22" fill="none" stroke="url(#ring)" stroke-width="10" transform="rotate(-18)"/>
+ <circle r="42" fill="#312e81" stroke="#a5b4fc" stroke-opacity=".55"/>
+ <path d="M-36 -9Q-5 -35 31 -13Q8 7 -30 28Q-48 8 -36 -9" fill="#6366f1" opacity=".65"/>
+ <ellipse rx="88" ry="22" fill="none" stroke="#67e8f9" stroke-opacity=".55" stroke-width="1.5" transform="rotate(-18)"/>
+</g>
+<!-- central AI core -->
+<g transform="translate(600 260)" filter="url(#glow)">
+ <circle r="105" fill="#4338ca" opacity=".12"><animate attributeName="r" values="92;116;92" dur="5s" repeatCount="indefinite"/></circle>
+ <circle r="78" fill="none" stroke="#67e8f9" stroke-width="1.5" opacity=".65" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="35s" repeatCount="indefinite"/></circle>
+ <circle r="63" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".85" stroke-dasharray="40 14"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/></circle>
+ <circle r="48" fill="url(#core)"/>
+ <path d="M-24 0L-8 -18L8 -18L25 0L8 18L-8 18Z" fill="none" stroke="#ecfeff" stroke-width="2" opacity=".9"/>
+ <circle r="7" fill="#fff"/>
+ <circle r="88" fill="none" stroke="#22d3ee" stroke-opacity=".18" stroke-width="12" filter="url(#soft)"/>
+</g>
+<!-- three orbiting project worlds -->
+<g>
+ <g transform="translate(315 210)">
+  <circle r="26" fill="#064e3b" stroke="#6ee7b7" stroke-width="1.5"/>
+  <path d="M-21 -4Q-2 -23 20 -8M-18 12Q0 -2 19 7" fill="none" stroke="#a7f3d0" stroke-width="4" opacity=".8"/>
+  <circle cx="-7" cy="-8" r="5" fill="#34d399"/>
+  <text x="0" y="52" text-anchor="middle" fill="#a7f3d0" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">AGRI WORLD</text>
+ </g>
+ <g transform="translate(850 335)">
+  <circle r="24" fill="#7c2d12" stroke="#fdba74" stroke-width="1.5"/>
+  <path d="M-19 -8L-4 -20L17 -7L11 14L-12 18Z" fill="#f97316" opacity=".7"/>
+  <circle cx="5" cy="-4" r="5" fill="#ffedd5"/>
+  <text x="0" y="49" text-anchor="middle" fill="#fed7aa" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">VISION WORLD</text>
+ </g>
+ <g transform="translate(420 390)">
+  <circle r="23" fill="#164e63" stroke="#67e8f9" stroke-width="1.5"/>
+  <path d="M-14 -12H14V12H-14Z" fill="none" stroke="#cffafe" stroke-width="2"/>
+  <path d="M-8 -4H8M-8 2H5M-8 8H10" stroke="#cffafe" stroke-width="2"/>
+  <text x="0" y="48" text-anchor="middle" fill="#a5f3fc" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">DATA WORLD</text>
+ </g>
+</g>
+<!-- spacecraft -->
+<g filter="url(#glow)">
+ <g transform="translate(180 330) rotate(-18)">
+  <path d="M-40 0Q-15 -12 34 -3L48 0L34 5Q-15 12 -40 0Z" fill="url(#ship)" stroke="#ecfeff" stroke-width="1"/>
+  <path d="M-8 -3L6 -17L17 -4Z" fill="#818cf8"/>
+  <path d="M-35 0L-68 -9L-45 0L-68 9Z" fill="#22d3ee" opacity=".8"><animate attributeName="opacity" values=".2;1;.2" dur=".7s" repeatCount="indefinite"/></path>
+  <circle cx="20" cy="0" r="3" fill="#fff"/>
+  <animateTransform attributeName="transform" type="translate" values="180 330;195 318;180 330" dur="7s" repeatCount="indefinite"/>
+ </g>
+</g>
+<!-- foreground horizon -->
+<path d="M0 465Q190 430 370 468T760 460T1200 450V540H0Z" fill="#050817" opacity=".8"/>
+<path d="M0 465Q190 430 370 468T760 460T1200 450" fill="none" stroke="#22d3ee" stroke-opacity=".3"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+ <text x="600" y="78" fill="#a5f3fc" font-size="14" letter-spacing="7">A PERSONAL COSMOS OF CODE &amp; CREATION</text>
+ <text x="600" y="160" fill="#fff" font-size="54" font-weight="700" letter-spacing="7">DEEKSHITH</text>
+ <text x="600" y="202" fill="#c4b5fd" font-size="18" letter-spacing="5">THE DEVELOPER UNIVERSE</text>
+ <text x="600" y="508" fill="#67e8f9" font-family="Consolas,monospace" font-size="13" letter-spacing="4">AI / ML  •  SOFTWARE  •  FULL STACK  •  DATA</text>
+</g>
+</svg>
